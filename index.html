@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Portfolio</title>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">Brijesh Pandey</div>
+            <!-- Mobile menu button -->
+            <button id="menu-toggle" class="sm:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+                </svg>
+            </button>
+            <!-- Navigation links -->
+            <nav id="menu" class="hidden sm:flex space-x-4">
+                <ul class="flex flex-col sm:flex-row sm:space-x-4">
+                    <li><a href="#about" class="block py-2 sm:py-0 text-gray-700 hover:text-blue-500">About</a></li>
+                    <li><a href="#projects" class="block py-2 sm:py-0 text-gray-700 hover:text-blue-500">Projects</a></li>
+                    <li><a href="#contact" class="block py-2 sm:py-0 text-gray-700 hover:text-blue-500">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+        
+        menuToggle.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- बाकी कंटेंट यहाँ आएगा -->
+
+    <section class="relative bg-cover bg-center py-20" style="background: url('https://media.licdn.com/dms/image/v2/C5103AQGb4od_dW7fPQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516744144390?e=2147483647&v=beta&t=21rTMEJsKXi3PkNoxEESMSRjD5mlTigttarAixJLpsk') no-repeat; background-size:100% 300px ; background-position: center; align-items: center;">
+    <div class="container mx-auto px-4">
+        <div class="max-w-2xl text-white">
+            <h1 class="text-4xl font-bold mb-4">Welcome to My Portfolio</h1>
+            <p class="text-lg mb-6">Showcasing my journey in web development, data science, and more.</p>
+            <a href="#projects" class="bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600 transition duration-300">View My Projects</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- content section  -->
+
+
+<section id="about" class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">About Me</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+                <p class="text-lg mb-4">
+                    Hi, I'm Brijesh Pandey. I'm passionate about web development, full-stack projects, and diving into data science and analytics. I love creating intuitive user interfaces and building smart solutions like chatbots and intelligent agents.
+                </p>
+                <p class="text-lg">
+                    My toolkit includes HTML5, CSS3, Tailwind CSS, and the MERN stack, along with a solid understanding of data science tools.
+                </p>
+            </div>
+            <div class="flex justify-center md:justify-end">
+                <img src="https://media.licdn.com/dms/image/v2/C5103AQGb4od_dW7fPQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516744144390?e=2147483647&v=beta&t=21rTMEJsKXi3PkNoxEESMSRjD5mlTigttarAixJLpsk" alt="About me" class="rounded-lg shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="about" class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">About Me</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+                <p class="text-lg mb-4">
+                    Hi, I'm Brijesh Pandey. I'm passionate about web development, full-stack projects, and diving into data science and analytics.
+                </p>
+                <p class="text-lg mb-6">
+                    My toolkit includes HTML5, CSS3, Tailwind CSS, the MERN stack, and a solid grasp of data science tools.
+                </p>
+
+                <!-- Progress Bars -->
+                <div class="space-y-4">
+                    <div>
+                        <p class="font-semibold">HTML5 & CSS3</p>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-blue-600 h-4 rounded-full" style="width: 90%; transition: width 1.5s;"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-semibold">JavaScript & MERN Stack</p>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-green-500 h-4 rounded-full" style="width: 85%; transition: width 1.5s;"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-semibold">Data Science & Analytics</p>
+                        <div class="w-full bg-gray-200 rounded-full h-4">
+                            <div class="bg-yellow-500 h-4 rounded-full" style="width: 80%; transition: width 1.5s;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end">
+                <img src="https://via.placeholder.com/400" alt="About me" class="rounded-lg shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+</body>
+</html>
